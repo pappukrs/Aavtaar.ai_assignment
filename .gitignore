@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter & IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data & Indexes
+data/pdfs/
+data/index/
+uploads/
+
+# Environment & secrets
+.env
+*.env
+
+# Streamlit
+.streamlit/
+
+# Cache
+__pycache__/
+*.pytest_cache/
+.mypy_cache/
+.pytest_cache/
+.dmypy.json
+.pyre/
+
+# Uvicorn reload
+*.pid

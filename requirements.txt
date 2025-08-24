@@ -1,0 +1,28 @@
+# Core
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.8.2
+
+# UI
+streamlit==1.37.1
+
+# RAG
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0.post1
+langchain==0.2.7
+langchain-community==0.2.7
+
+# PDF + OCR + Highlight
+pymupdf==1.24.9           # aka fitz
+pdf2image==1.17.0
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# Optional local LLM via Ollama (install Ollama separately)
+openai==1.40.0  # used to call local endpoints too
+requests==2.32.3
+
+# Eval (optional)
+ragas==0.1.9
+numpy==1.26.4
+pandas==2.2.2
